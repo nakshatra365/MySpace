@@ -1,0 +1,292 @@
+*{margin: 0;
+padding: 0;}
+body{
+    background-color:#28283B;
+}
+
+
+header{
+     background-color: #28282C; 
+    padding:30px;
+    
+    
+}
+.upperpart{
+    padding:15px;
+    width: 100%;
+    max-height: 60px;
+   background-color: #28282B;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.upperleft{
+    
+    font-size: 30px;
+   
+}
+.logokgec {
+    color:white;
+
+}
+span{
+    color: rgb(100, 100, 255);
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 45px;
+}
+
+.upperright{
+   
+   display: flex;
+    padding:20px;
+    color:white;
+    gap:75px;
+    font-size:25px;
+
+
+}
+.uprrightlogin{
+    background-color: blue;
+    border-radius: 10px;
+
+    
+    
+}
+.uprrightlogin a {
+    
+    color: white;
+    text-decoration: none;
+    display:inline-block;  
+   font-size: clamp(15px, 1.75vw, 20px); 
+  padding: 6px 10px;
+}
+
+.uprright1{
+    cursor: pointer;
+    transition: all;
+
+}
+.uprright1:hover{
+    color:rgb(107, 107, 218) ; 
+
+} 
+.uprright2{
+    cursor: pointer;
+    transition: all;
+
+}
+.uprright2:hover{
+    color:rgb(107, 107, 218) ; 
+
+} 
+.uprright3{
+    cursor: pointer;
+    transition: all;
+
+}
+.uprright3:hover{
+    color:rgb(107, 107, 218) ; 
+
+} 
+.uprright4{
+    cursor: pointer;
+    transition: all;
+
+}
+.uprright4:hover{
+    color:rgb(107, 107, 218) ; 
+
+} 
+ 
+
+/* CSS of the Body(main part) */
+
+.middlepart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+
+
+
+.f_line{
+    
+    color:white ;
+    font-size: 45px;
+}
+
+.s_line{
+    color:white;
+    font-size: 45px;
+    margin-top:10px;
+}
+.blue-text{
+    color:skyblue;
+    font-size: 46px;
+    font-weight: lighter;
+}
+.midcontent{
+    margin:120px
+}
+.small_line{
+    color:white;
+    font-size: 20px;
+    font-weight: lighter;
+    margin-top: 10px;
+    margin-left: 35px;
+}
+.stlearningbutton{
+    display: inline-block;
+    padding: 10px;
+    color:white;
+    background-color: rgb(31, 102, 177);
+    border-radius: 6px;
+    width:max-content;
+    font-size: larger;
+    margin-top:70px;
+    margin-left: 150px;
+    font-weight: lighter;
+    cursor:pointer;
+    
+}
+footer{
+ background-color: #28282B;
+ padding: 30px;
+}
+
+.lpline{
+    color:white;
+    padding: 40px;
+    font-weight:lighter ;
+    font-size: 25px;
+}
+.offerings{
+    display: flex;
+    margin-left: 70px;
+    gap:50px;
+}
+
+/* for the web development logo */
+.l1{
+    display: inline-block;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-right: 30px;
+    border-radius: 12px;
+    background-color:#2D2D30;
+     cursor: pointer;
+
+}
+.img1{
+    margin-left: 50px;
+}
+.l1t{
+    color:white;
+    font-weight: lighter;
+    padding: 10px;
+    margin-left: 20px;
+    
+}
+.l1t2{
+    color:white;
+    font-weight: lighter;
+    margin-left: 50px;
+   
+}
+
+
+
+
+/* for the programming logo */
+
+
+
+
+
+.l2{
+    display: inline-block;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-right: 50px;
+   
+    border-radius: 12px;
+    background-color:#2D2D30;
+     cursor: pointer;
+}
+.img2{
+    margin-left: 50px;
+}
+.l2t{
+    color:white;
+    font-weight: lighter;
+    padding: 10px;
+    margin-left: 20px;
+    
+}
+.l2t2{
+    color:white;
+    font-weight: lighter;
+    margin-left: 50px;
+}
+
+
+
+/* 
+for the video and audio editing logo */
+
+.l3{
+    display: inline-block;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-right: 30px;
+   
+    border-radius: 12px;
+    background-color:#2D2D30;
+     cursor: pointer;
+}
+.img3{
+    margin-left: 70px;
+}
+.l3t{
+    color:white;
+    font-weight: lighter;
+    padding: 10px;
+    margin-left: 20px;
+    
+}
+.l3t2{
+    color:white;
+    font-weight: lighter;
+    margin-left: 50px;
+}
+
+/* for the graphic designing logo */
+
+.l4{
+    display: inline-block;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-right: 30px;
+   
+    border-radius: 12px;
+    background-color:#2D2D30;
+     cursor: pointer;
+}
+.img4{
+    margin-left: 70px;
+    margin-bottom: 25px;
+}
+.l4t{
+    color:white;
+    font-weight: lighter;
+    padding: 10px;
+    margin-left: 20px;
+    
+}
+.l4t2{
+    color:white;
+    font-weight: lighter;
+    margin-left: 50px;
+}
